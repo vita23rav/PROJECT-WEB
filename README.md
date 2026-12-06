@@ -83,3 +83,68 @@ PROJECT-WEB/
 ## Status Project
 
 Sistem Informasi Penggajian Karyawan merupakan aplikasi berbasis web untuk pengelolaan data karyawan, jabatan, dan penggajian.
+
+## Tangkapan Layar##
+
+**login**
+
+Username: admin
+
+Password: Admin123!
+
+<img width="237" height="207" alt="login" src="https://github.com/user-attachments/assets/0e8a7f2f-1962-454e-b524-f8ea18160c3a" />
+
+
+
+**Dashboard**
+
+<img width="640" height="292" alt="dashboard" src="https://github.com/user-attachments/assets/93b8793f-9c6e-40b9-b080-088c54ddced2" />
+
+
+
+
+**Data Karyawan**
+
+<img width="619" height="251" alt="data karyawan" src="https://github.com/user-attachments/assets/83c0721a-a625-4a1c-bb93-ee40d32a0fca" />
+
+
+
+
+**Jabatan**
+
+<img width="622" height="224" alt="data jabatan" src="https://github.com/user-attachments/assets/1c3e6daf-b5cb-4ad5-a325-43247f37f4cd" />
+
+
+
+
+**Penggajian**
+
+<img width="620" height="143" alt="halaman penggajian" src="https://github.com/user-attachments/assets/a141d105-baf9-44af-97e6-42134db6eea5" />
+
+
+
+
+**Grafik Penggajian**
+
+<img width="290" height="254" alt="grafik penggajian" src="https://github.com/user-attachments/assets/15e2dfe8-58e5-4ae5-9196-1787e420dce4" />
+
+
+
+
+**Laporan**
+
+<img width="620" height="260" alt="laporan" src="https://github.com/user-attachments/assets/3ebda772-73ea-41fd-96a3-23a50b672639" />
+
+
+
+
+**Slip Gaji**
+
+<img width="206" height="260" alt="slip gaji" src="https://github.com/user-attachments/assets/f7fa7bbb-9fe4-460b-9e30-4f8922cac04f" />
+
+
+
+
+
+
+
