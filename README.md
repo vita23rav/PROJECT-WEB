@@ -139,12 +139,4 @@ Password: Admin123!
 
 
 **Slip Gaji**
-
 <img width="206" height="260" alt="slip gaji" src="https://github.com/user-attachments/assets/f7fa7bbb-9fe4-460b-9e30-4f8922cac04f" />
-
-
-
-
-
-
-
