@@ -134,3 +134,29 @@ Pengguna dapat memilih:
 ## Status Project
 
 Project Kasir Minimarket merupakan aplikasi sederhana untuk pengelolaan data barang dan simulasi transaksi penjualan berbasis web.
+
+## Tangkapan layar
+
+**Dashboard**
+
+<img width="416" height="259" alt="dashboard" src="https://github.com/user-attachments/assets/79da93ee-6635-448f-80d0-f5aae6b88a06" />
+
+**Tambah Barang**
+
+<img width="269" height="266" alt="tambah_barang" src="https://github.com/user-attachments/assets/e594de64-c378-4dfe-b7f8-4c893961eae7" />
+
+**Transaksi Kasir**
+
+<img width="335" height="263" alt="transaksi_kasir" src="https://github.com/user-attachments/assets/a1fe0bf8-6e52-43ea-a8fc-89ef5980bd9b" />
+
+
+
+
+
+
+
+
+
+
+
+
